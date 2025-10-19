@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fouri – AI Token Launchpad on BNB Chain</title>
+  <meta name="description" content="Fouri is the AI token launchpad on BNB Chain for memecoins and diversified tokens. Launch from X and claim creator rewards in USDC.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html, body { background:#0b0f0f; }
+  </style>
+</head>
+<body class="min-h-screen w-full bg-gray-950 text-gray-100">
+  <!-- NAV -->
+  <header class="sticky top-0 z-40 backdrop-blur bg-gray-950/70 border-b border-white/10">
+    <div class="mx-auto max-w-6xl px-6 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <!-- HandLogo -->
+        <div class="relative h-9 w-9">
+          <svg viewBox="0 0 64 64" class="h-full w-full">
+            <defs>
+              <linearGradient id="g" x1="0" x2="1">
+                <stop offset="0%" stop-color="#34d399" />
+                <stop offset="100%" stop-color="#22d3ee" />
+              </linearGradient>
+            </defs>
+            <path d="M20 12c2-4 8-4 10 0v12h2V10c2-4 8-4 10 0v14h2V14c2-4 8-4 10 0v24c0 9-7 16-16 16H28c-9 0-16-7-16-16v-8c0-6 6-10 8-18z" fill="url(#g)" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" />
+          </svg>
+        </div>
+        <span class="text-xl font-bold tracking-tight">Fouri</span>
+      </div>
+      <nav class="hidden md:flex items-center gap-6 text-sm text-gray-300">
+        <a href="#how" class="hover:text-white">How it works</a>
+        <a href="#features" class="hover:text-white">Features</a>
+        <a href="#rewards" class="hover:text-white">Creator rewards</a>
+        <a href="#faq" class="hover:text-white">FAQ</a>
+      </nav>
+      <div class="flex items-center gap-2">
+        <a href="#start" class="rounded-2xl px-4 py-2 bg-emerald-500/90 hover:bg-emerald-400 text-black font-semibold shadow">
+          Launch on X
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="relative overflow-hidden">
+    <div class="absolute -top-40 -left-40 h-96 w-96 rounded-full bg-emerald-500/20 blur-3xl"></div>
+    <div class="absolute -bottom-40 -right-40 h-96 w-96 rounded-full bg-cyan-500/10 blur-3xl"></div>
+    <div class="mx-auto max-w-6xl px-6 py-20 md:py-28">
+      <div class="grid md:grid-cols-2 gap-10 items-center">
+        <div>
+          <h1 class="text-4xl md:text-6xl font-extrabold leading-tight">
+            I’m <span class="bg-gradient-to-r from-emerald-400 to-cyan-400 bg-clip-text text-transparent">Fouri</span> — the AI token launchpad on <span class="whitespace-nowrap">@BNBChain</span>.
+          </h1>
+          <p class="mt-5 text-lg text-gray-300">
+            Launch memecoins and diversified tokens right from X. I deploy contracts, seed liquidity, post your launch thread, and stream USDC creator rewards — automatically.
+          </p>
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a href="#start" class="rounded-xl px-5 py-3 bg-white text-gray-900 font-semibold shadow hover:bg-gray-100">/launch on X</a>
+            <a href="#docs" class="rounded-xl px-5 py-3 border border-white/20 hover:border-white/40">Docs</a>
+          </div>
+          <p class="mt-4 text-sm text-gray-400">No creator fees • Audited templates • Social‑native</p>
+        </div>
+        <div class="rounded-3xl border border-white/10 bg-white/5 p-6 shadow-2xl">
+          <!-- LaunchDiagram -->
+          <div class="grid gap-4">
+            <div class="grid grid-cols-3 gap-4">
+              <div class="rounded-xl border border-white/10 bg-gray-900 p-4"><div class="text-sm text-gray-400">X command</div><div class="font-semibold">/launch</div></div>
+              <div class="rounded-xl border border-white/10 bg-gray-900 p-4"><div class="text-sm text-gray-400">intent &amp; params</div><div class="font-semibold">AI parse</div></div>
+              <div class="rounded-xl border border-white/10 bg-gray-900 p-4"><div class="text-sm text-gray-400">one‑tap edits</div><div class="font-semibold">Confirm</div></div>
+            </div>
+            <div class="grid grid-cols-3 gap-4">
+              <div class="rounded-xl border border-white/10 bg-gray-900 p-4"><div class="text-sm text-gray-400">BEP‑20 contract</div><div class="font-semibold">Deploy</div></div>
+              <div class="rounded-xl border border-white/10 bg-gray-900 p-4"><div class="text-sm text-gray-400">seed &amp; verify</div><div class="font-semibold">Liquidity</div></div>
+              <div class="rounded-xl border border-white/10 bg-gray-900 p-4"><div class="text-sm text-gray-400">launch thread</div><div class="font-semibold">Post</div></div>
+            </div>
+            <div class="grid grid-cols-3 gap-4">
+              <div class="rounded-xl border border-white/10 bg-gray-900 p-4"><div class="text-sm text-gray-400">holders &amp; LP</div><div class="font-semibold">Track</div></div>
+              <div class="rounded-xl border border-white/10 bg-gray-900 p-4"><div class="text-sm text-gray-400">USDC accrue</div><div class="font-semibold">Rewards</div></div>
+              <div class="rounded-xl border border-white/10 bg-gray-900 p-4"><div class="text-sm text-gray-400">pull or stream</div><div class="font-semibold">Claim</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section id="how" class="mx-auto max-w-6xl px-6 py-16">
+    <h2 class="text-3xl md:text-4xl font-bold">How Fouri works</h2>
+    <p class="mt-3 text-gray-300">Five quick steps from idea to on‑chain token with creator rewards.</p>
+    <ol class="mt-8 grid gap-6 md:grid-cols-5">
+      <li class="rounded-2xl border border-white/10 bg-white/5 p-5">
+        <div class="flex items-center gap-3">
+          <div class="h-9 w-9 rounded-full bg-emerald-500/20 text-emerald-300 grid place-items-center font-bold">1</div>
+          <h3 class="font-semibold">Say /launch on X</h3>
+        </div>
+        <p class="mt-3 text-sm text-gray-300">Mention or DM @Fouri with /launch plus your token idea (name, ticker, supply).</p>
+      </li>
+      <li class="rounded-2xl border border-white/10 bg-white/5 p-5">
+        <div class="flex items-center gap-3">
+          <div class="h-9 w-9 rounded-full bg-emerald-500/20 text-emerald-300 grid place-items-center font-bold">2</div>
+          <h3 class="font-semibold">Confirm details</h3>
+        </div>
+        <p class="mt-3 text-sm text-gray-300">I propose defaults (supply, decimals, liquidity, taxes). Edit in chat or tap quick options.</p>
+      </li>
+      <li class="rounded-2xl border border-white/10 bg-white/5 p-5">
+        <div class="flex items-center gap-3">
+          <div class="h-9 w-9 rounded-full bg-emerald-500/20 text-emerald-300 grid place-items-center font-bold">3</div>
+          <h3 class="font-semibold">On‑chain deploy</h3>
+        </div>
+        <p class="mt-3 text-sm text-gray-300">I deploy a BEP‑20 using a vetted template, set liquidity, and verify the contract.</p>
+      </li>
+      <li class="rounded-2xl border border-white/10 bg-white/5 p-5">
+        <div class="flex items-center gap-3">
+          <div class="h-9 w-9 rounded-full bg-emerald-500/20 text-emerald-300 grid place-items-center font-bold">4</div>
+          <h3 class="font-semibold">Go social</h3>
+        </div>
+        <p class="mt-3 text-sm text-gray-300">I post the launch thread on X with images, links, and a safety card.</p>
+      </li>
+      <li class="rounded-2xl border border-white/10 bg-white/5 p-5">
+        <div class="flex items-center gap-3">
+          <div class="h-9 w-9 rounded-full bg-emerald-500/20 text-emerald-300 grid place-items-center font-bold">5</div>
+          <h3 class="font-semibold">Claim rewards</h3>
+        </div>
+        <p class="mt-3 text-sm text-gray-300">Creators earn USDC via the rewards contract. Claim anytime or let it auto‑stream.</p>
+      </li>
+    </ol>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" class="mx-auto max-w-6xl px-6 py-16">
+    <h2 class="text-3xl md:text-4xl font-bold">What I automate</h2>
+    <div class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      <!-- Feature cards -->
+      <div class="rounded-2xl border border-white/10 bg-white/5 p-6 hover:bg-white/10 transition">
+        <div class="flex items-center gap-3">
+          <div class="h-10 w-10 rounded-xl bg-white/10 grid place-items-center text-emerald-300">
+            <svg viewBox="0 0 24 24" class="h-6 w-6" fill="currentColor"><path d="M3 5a2 2 0 0 1 2-2h6l2 2h6a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5z"/></svg>
+          </div>
+          <h3 class="font-semibold">AI Command on X</h3>
+        </div>
+        <p class="mt-3 text-sm text-gray-300">Talk to @Fouri on X. Use /launch in a post or DM. I parse intent, fill in the blanks, and confirm in seconds.</p>
+      </div>
+
+      <div class="rounded-2xl border border-white/10 bg-white/5 p-6 hover:bg-white/10 transition">
+        <div class="flex items-center gap-3">
+          <div class="h-10 w-10 rounded-xl bg-white/10 grid place-items-center text-emerald-300">
+            <svg viewBox="0 0 24 24" class="h-6 w-6" fill="currentColor"><path d="M12 2l9 5v10l-9 5-9-5V7l9-5zm0 2.3L5 7.2v9.6l7 4 7-4V7.2l-7-2.9z"/></svg>
+          </div>
+          <h3 class="font-semibold">BNB Chain Native</h3>
+        </div>
+        <p class="mt-3 text-sm text-gray-300">Deploy BEP‑20 tokens with audited templates. Configure supply, ticker, tax/burn, liquidity and ownership.</p>
+      </div>
+
+      <div class="rounded-2xl border border-white/10 bg-white/5 p-6 hover:bg-white/10 transition">
+        <div class="flex items-center gap-3">
+          <div class="h-10 w-10 rounded-xl bg-white/10 grid place-items-center text-emerald-300">
+            <svg viewBox="0 0 24 24" class="h-6 w-6" fill="currentColor"><path d="M4 4h16v4H4V4zm0 6h10v4H4v-4zm0 6h16v4H4v-4z"/></svg>
+          </div>
+          <h3 class="font-semibold">Auto Liquidity + Posts</h3>
+        </div>
+        <p class="mt-3 text-sm text-gray-300">I provision liquidity, verify on chain, and publish the launch thread with art, links, and safety notes.</p>
+      </div>
+
+      <div class="rounded-2xl border border-white/10 bg-white/5 p-6 hover:bg-white/10 transition">
+        <div class="flex items-center gap-3">
+          <div class="h-10 w-10 rounded-xl bg-white/10 grid place-items-center text-emerald-300">
+            <svg viewBox="0 0 24 24" class="h-6 w-6" fill="currentColor"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zm1 5v2.05a3.5 3.5 0 010 6.9V18h-2v-2.05a3.5 3.5 0 010-6.9V7h2z"/></svg>
+          </div>
+          <h3 class="font-semibold">Creator Rewards in USDC</h3>
+        </div>
+        <p class="mt-3 text-sm text-gray-300">Every launch through Fouri earns the creator USDC via a rewards contract automated by keepers.</p>
+      </div>
+
+      <div class="rounded-2xl border border-white/10 bg-white/5 p-6 hover:bg-white/10 transition">
+        <div class="flex items-center gap-3">
+          <div class="h-10 w-10 rounded-xl bg-white/10 grid place-items-center text-emerald-300">
+            <svg viewBox="0 0 24 24" class="h-6 w-6" fill="currentColor"><path d="M12 21l-8-6 8-6 8 6-8 6zM4 7l8-6 8 6-8 6-8-6z"/></svg>
+          </div>
+          <h3 class="font-semibold">No Creator Fees</h3>
+        </div>
+        <p class="mt-3 text-sm text-gray-300">Inspired by pump-style simplicity, but fees stay at zero for creators launching through Fouri.</p>
+      </div>
+
+      <div class="rounded-2xl border border-white/10 bg-white/5 p-6 hover:bg-white/10 transition">
+        <div class="flex items-center gap-3">
+          <div class="h-10 w-10 rounded-xl bg-white/10 grid place-items-center text-emerald-300">
+            <svg viewBox="0 0 24 24" class="h-6 w-6" fill="currentColor"><path d="M12 2l7 4v6c0 5-3.4 9.4-7 10-3.6-.6-7-5-7-10V6l7-4z"/></svg>
+          </div>
+          <h3 class="font-semibold">Safety &amp; Ownership</h3>
+        </div>
+        <p class="mt-3 text-sm text-gray-300">Options to renounce, lock liquidity, and publish a plain‑English safety card automatically.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CREATOR REWARDS -->
+  <section id="rewards" class="mx-auto max-w-6xl px-6 py-16">
+    <div class="grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <h2 class="text-3xl md:text-4xl font-bold">Creator rewards in USDC</h2>
+        <p class="mt-3 text-gray-300">When you launch through Fouri, you accrue USDC. Rewards are handled by an on‑chain contract (pull or stream), with automation via keepers. Transparent, claimable anytime.</p>
+        <ul class="mt-6 space-y-2 text-sm text-gray-300 list-disc list-inside">
+          <li>Configurable reward schedule (instant, periodic, or streamed)</li>
+          <li>Auditable accounting per creator address</li>
+          <li>Zero creator fees on launch</li>
+        </ul>
+      </div>
+      <div class="rounded-3xl border border-white/10 bg-white/5 p-6">
+        <h3 class="font-semibold">Estimate your rewards</h3>
+        <p class="mt-1 text-sm text-gray-400">Example calculator. Set your expected launches and rate.</p>
+        <div class="mt-4 grid gap-4">
+          <label class="text-sm">Expected launches per week
+            <input id="launches" type="range" min="0" max="50" value="3" class="w-full" />
+          </label>
+          <div class="flex items-center justify-between text-sm">
+            <span class="text-gray-400"><span id="launchesLabel">3</span> launches</span>
+            <span class="text-gray-400">Rate</span>
+          </div>
+          <input id="rate" type="number" value="50" class="w-full rounded-xl bg-black/40 border border-white/10 px-3 py-2" placeholder="USDC per launch" />
+          <div class="rounded-2xl border border-emerald-500/30 bg-emerald-500/10 p-4">
+            <div class="text-sm text-emerald-200">Estimated weekly rewards</div>
+            <div id="estimate" class="text-3xl font-extrabold">150 USDC</div>
+          </div>
+        </div>
+        <p class="mt-3 text-xs text-gray-400">*For illustration only. Actual rewards depend on program settings and on‑chain parameters.*</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- START SECTION -->
+  <section id="start" class="mx-auto max-w-6xl px-6 py-16">
+    <div class="rounded-3xl border border-white/10 bg-gradient-to-br from-emerald-500/10 to-cyan-500/10 p-10 text-center">
+      <h2 class="text-3xl md:text-4xl font-bold">Ready to launch?</h2>
+      <p class="mt-3 text-gray-300">Mention <span class="font-semibold">@Fouri</span> on X and type <span class="font-mono bg-white/10 px-2 py-1 rounded">/launch</span>. I’ll handle the rest.</p>
+      <div class="mt-6 flex flex-wrap items-center justify-center gap-3">
+        <a class="rounded-xl px-5 py-3 bg-white text-gray-900 font-semibold shadow hover:bg-gray-100" href="#">Open X</a>
+        <a class="rounded-xl px-5 py-3 border border-white/20 hover:border-white/40" href="#docs">Read the docs</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="mx-auto max-w-6xl px-6 py-16">
+    <h2 class="text-3xl md:text-4xl font-bold">FAQ</h2>
+    <div class="mt-8 grid gap-4">
+      <div class="rounded-2xl border border-white/10 overflow-hidden">
+        <button class="faq-btn w-full text-left px-5 py-4 bg-white/5 hover:bg-white/10 flex items-center justify-between">
+          <span class="font-medium">What parameters can I set at launch?</span>
+          <span class="text-gray-400">+</span>
+        </button>
+        <div class="faq-panel hidden px-5 py-4 text-sm text-gray-300 bg-black/30 border-t border-white/5">Name, ticker, total supply, decimals, liquidity amount, tax/burn, marketing wallet, ownership (renounce or keep), and optional locks.</div>
+      </div>
+      <div class="rounded-2xl border border-white/10 overflow-hidden">
+        <button class="faq-btn w-full text-left px-5 py-4 bg-white/5 hover:bg-white/10 flex items-center justify-between">
+          <span class="font-medium">How do creator rewards work?</span>
+          <span class="text-gray-400">+</span>
+        </button>
+        <div class="faq-panel hidden px-5 py-4 text-sm text-gray-300 bg-black/30 border-t border-white/5">Each launch registers your address in the rewards contract. USDC accrues per launch based on program settings. You can claim anytime or opt into streaming payouts.</div>
+      </div>
+      <div class="rounded-2xl border border-white/10 overflow-hidden">
+        <button class="faq-btn w-full text-left px-5 py-4 bg-white/5 hover:bg-white/10 flex items-center justify-between">
+          <span class="font-medium">Do you charge creator fees?</span>
+          <span class="text-gray-400">+</span>
+        </button>
+        <div class="faq-panel hidden px-5 py-4 text-sm text-gray-300 bg-black/30 border-t border-white/5">No creator fees for launches made through Fouri. Network fees and DEX liquidity costs still apply.</div>
+      </div>
+      <div class="rounded-2xl border border-white/10 overflow-hidden">
+        <button class="faq-btn w-full text-left px-5 py-4 bg-white/5 hover:bg-white/10 flex items-center justify-between">
+          <span class="font-medium">Is this only for memecoins?</span>
+          <span class="text-gray-400">+</span>
+        </button>
+        <div class="faq-panel hidden px-5 py-4 text-sm text-gray-300 bg-black/30 border-t border-white/5">No. Fouri supports memecoins and diversified tokens (utility or creator tokens) as long as they meet safety guidelines.</div>
+      </div>
+      <div class="rounded-2xl border border-white/10 overflow-hidden">
+        <button class="faq-btn w-full text-left px-5 py-4 bg-white/5 hover:bg-white/10 flex items-center justify-between">
+          <span class="font-medium">Security?</span>
+          <span class="text-gray-400">+</span>
+        </button>
+        <div class="faq-panel hidden px-5 py-4 text-sm text-gray-300 bg-black/30 border-t border-white/5">Templates are audited, transactions require explicit confirmation, and optional liquidity locks/renounce features reduce admin risk. Always DYOR.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-white/10">
+    <div class="mx-auto max-w-6xl px-6 py-10 text-sm text-gray-400 flex flex-col md:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-3">
+        <div class="relative h-7 w-7">
+          <svg viewBox="0 0 64 64" class="h-full w-full">
+            <use href="#hand" />
+          </svg>
+        </div>
+        <span>© <span id="year"></span> Fouri • AI token launchpad on BNB Chain</span>
+      </div>
+      <div class="flex gap-4">
+        <a href="#" class="hover:text-white">X (Twitter)</a>
+        <a href="#" class="hover:text-white">Docs</a>
+        <a href="#" class="hover:text-white">Terms</a>
+        <a href="#" class="hover:text-white">Privacy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Simple interactivity for calculator
+    const launches = document.getElementById('launches');
+    const launchesLabel = document.getElementById('launchesLabel');
+    const rate = document.getElementById('rate');
+    const estimate = document.getElementById('estimate');
+    function updateEstimate() {
+      const l = Number(launches.value || 0);
+      const r = Number(rate.value || 0);
+      launchesLabel.textContent = l;
+      const est = Math.max(0, Math.round(l * r));
+      estimate.textContent = est.toLocaleString() + ' USDC';
+    }
+    launches.addEventListener('input', updateEstimate);
+    rate.addEventListener('input', updateEstimate);
+    updateEstimate();
+
+    // FAQ toggles
+    document.querySelectorAll('.faq-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const panel = btn.nextElementSibling;
+        panel.classList.toggle('hidden');
+        const sign = btn.querySelector('span:last-child');
+        sign.textContent = panel.classList.contains('hidden') ? '+' : '−';
+      });
+    });
+
+    // Year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
